@@ -1,0 +1,107 @@
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Obal aplikace, aby to i na PC vypadalo jako mobil */
+.app-container {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.sekce {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Velký select pro tlusté prsty */
+select {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+/* Kartička pro každý nápoj */
+.drink-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.drink-name {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Tlačítka plus a minus */
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-krok {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 50%;
+    background-color: #e0e0e0;
+    color: #333;
+    cursor: pointer;
+}
+
+.btn-krok:active {
+    background-color: #ccc;
+}
+
+.drink-count {
+    font-size: 20px;
+    font-weight: bold;
+    min-width: 20px;
+    text-align: center;
+}
+
+/* Obří tlačítko na odeslání */
+#btnOdeslat {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#btnOdeslat:active {
+    background-color: #45a049;
+}
+
+#statusMessage {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}

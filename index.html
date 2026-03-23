@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kafíčko App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>Kafíčko</h1>
+        
+        <div class="sekce">
+            <label for="userSelect">Kdo pije?</label>
+            <select id="userSelect">
+                <option value="">-- Načítám uživatele... --</option>
+            </select>
+        </div>
+
+        <div class="sekce" id="drinksContainer">
+            <p>Načítám nápoje...</p>
+            </div>
+
+        <button id="btnOdeslat" onclick="odeslatData()">Odeslat do systému</button>
+        <p id="statusMessage"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
