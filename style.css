@@ -7,7 +7,7 @@ body {
     justify-content: center;
 }
 
-/* Obal aplikace, aby to i na PC vypadalo jako mobil */
+/* Obal aplikace */
 .app-container {
     background: white;
     width: 100%;
@@ -30,7 +30,7 @@ label {
     margin-bottom: 8px;
 }
 
-/* Velký select pro tlusté prsty */
+/* Velký select */
 select {
     width: 100%;
     padding: 15px;
@@ -38,7 +38,7 @@ select {
     border-radius: 8px;
 }
 
-/* Kartička pro každý nápoj */
+/* Karta pro každý nápoj */
 .drink-item {
     display: flex;
     justify-content: space-between;
@@ -82,7 +82,7 @@ select {
     text-align: center;
 }
 
-/* Obří tlačítko na odeslání */
+/* Tlačítko na odeslání */
 #btnOdeslat {
     width: 100%;
     padding: 15px;
